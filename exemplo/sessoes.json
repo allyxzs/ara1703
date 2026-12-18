@@ -1,0 +1,30 @@
+{
+  "chronic": 2100,
+  "sessions": [
+    {
+      "day": 0,
+      "minutes": 60,
+      "rpe": 7
+    },
+    {
+      "day": 2,
+      "minutes": 80,
+      "rpe": 7
+    },
+    {
+      "day": 3,
+      "minutes": 45,
+      "rpe": 8
+    },
+    {
+      "day": 5,
+      "minutes": 120,
+      "rpe": 7.5
+    },
+    {
+      "day": 6,
+      "minutes": 40,
+      "rpe": 5
+    }
+  ]
+}
